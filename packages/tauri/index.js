@@ -18,6 +18,15 @@ const GLOBAL_PLUGIN = "tauri-module-federation-global";
 const LOG_PREFIX = "[@module-federation/tauri]";
 
 /**
+ * The globals this module reads or sets, typed so `checkJs` accepts them.
+ * @type {typeof globalThis & {
+ *   __TAURI_INTERNALS__?: { convertFileSrc?: (path: string, protocol?: string) => string };
+ *   __MF_TAURI_RUNTIME_PLUGIN__?: boolean;
+ * }}
+ */
+const runtimeGlobals = globalThis;
+
+/**
  * How this webview reaches the `mf` custom scheme, or `null` outside Tauri.
  *
  * - macOS, iOS and Linux load custom schemes directly: `mf://<authority>/...`.
@@ -28,7 +37,7 @@ const LOG_PREFIX = "[@module-federation/tauri]";
  * @returns {{ prefix: string, workaround: boolean } | null}
  */
 function protocol() {
-	const convert = globalThis.__TAURI_INTERNALS__?.convertFileSrc;
+	const convert = runtimeGlobals.__TAURI_INTERNALS__?.convertFileSrc;
 	if (typeof convert !== "function") return null;
 	// "mf://localhost/" or "http(s)://mf.localhost/"
 	const base = String(convert("", SCHEME));
@@ -162,7 +171,7 @@ function registerGlobal() {
 
 const hostPlugin = () => {
 	// Lets the Tauri plugin's debug check see that the runtime plugin is in use.
-	globalThis.__MF_TAURI_RUNTIME_PLUGIN__ = true;
+	runtimeGlobals.__MF_TAURI_RUNTIME_PLUGIN__ = true;
 
 	/** @type {RuntimePlugin} */
 	const plugin = {
