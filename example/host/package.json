@@ -24,7 +24,7 @@
 		"@tauri-apps/cli": "^2.10.1",
 		"https-proxy-agent": "^9.0.0",
 		"serve": "^14.2.6",
-		"typescript": "^5.8.3",
+		"typescript": "^7.0.0",
 		"wait-on": "^9.0.4",
 		"webpack": "^5.106.0"
 	}
