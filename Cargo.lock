@@ -3466,7 +3466,7 @@ dependencies = [
  "sha",
  "tauri",
  "tauri-plugin",
- "thiserror 1.0.61",
+ "thiserror 2.0.18",
  "url",
 ]
 

@@ -15,7 +15,7 @@ links = "tauri-plugin-module-federation"
 [dependencies]
 tauri = "2.10"
 serde = "1.0"
-thiserror = "1.0"
+thiserror = "2.0"
 reqwest = "0.12.5"
 log = "0.4"
 url = "2.5.2"
