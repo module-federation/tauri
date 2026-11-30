@@ -3842,7 +3842,7 @@ dependencies = [
 
 [[package]]
 name = "tauri-plugin-module-federation"
-version = "1.1.0"
+version = "1.1.1"
 dependencies = [
  "base64 0.23.1",
  "form_urlencoded",
