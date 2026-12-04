@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1 (2026-11-30)
+
+## What's Changed
+* chore(deps): combine open Renovate updates by @Nsttt in https://github.com/module-federation/tauri/pull/61
+
+
+**Full Changelog**: https://github.com/module-federation/tauri/compare/1.1.0...1.1.1
+
 ## 1.1.0 (2026-11-18)
 
 ## What's Changed
