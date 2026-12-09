@@ -8,9 +8,6 @@ pub enum Error {
     Io(#[from] std::io::Error),
     #[error("local remote prefix must be an http(s) URL with a host, got {0:?}")]
     InvalidLocalPrefix(String),
-    #[cfg(mobile)]
-    #[error(transparent)]
-    PluginInvoke(#[from] tauri::plugin::mobile::PluginInvokeError),
 }
 
 impl Serialize for Error {

@@ -58,6 +58,12 @@ On Windows and Android the remote's host goes under `localhost`, so a request th
 
 The Tauri plugin does not depend on the authority matching the remote. Each entry request records which origin its `mf` authority stands for, taken from `fullUrl`, and chunk requests are mapped back through that record.
 
+### Mobile
+
+The plugin is Rust only. It ships no Kotlin or Swift project, so mobile apps need no extra Gradle or Xcode setup beyond what Tauri itself requires.
+
+On Android, the plugin verifies HTTPS remotes against the Mozilla root store (`webpki-root-certs`) instead of the system trust store. reqwest's default system verifier needs JNI initialization and a bundled Kotlin component, and without them every HTTPS request panics. The consequence is that certificate authorities installed only on the device, such as a corporate proxy CA, are not trusted for remotes on Android.
+
 ## Runtime plugin hooks
 
 | Hook | What it does |
