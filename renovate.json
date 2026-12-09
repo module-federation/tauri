@@ -7,6 +7,7 @@
   ],
   "ignorePresets": [":ignoreModulesAndTests"],
   "enabledManagers": ["cargo", "github-actions", "npm"],
+  "minimumReleaseAge": "2 days",
   "semanticCommits": "enabled",
   "semanticCommitType": "chore",
   "semanticCommitScope": "deps",
