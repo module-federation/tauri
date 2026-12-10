@@ -3,15 +3,10 @@ use std::{path::PathBuf, time::Duration};
 use tauri::{
     path::BaseDirectory,
     plugin::{Builder as PluginBuilder, TauriPlugin},
-    Manager, Runtime,
+    AppHandle, Manager, Runtime,
 };
 
 pub use models::*;
-
-#[cfg(desktop)]
-mod desktop;
-#[cfg(mobile)]
-mod mobile;
 
 mod cache;
 mod error;
@@ -22,12 +17,21 @@ mod protocol;
 pub use error::{Error, Result};
 pub use local::LocalRemotes;
 
-#[cfg(desktop)]
-use desktop::TauriPluginModuleFederation;
-#[cfg(mobile)]
-use mobile::TauriPluginModuleFederation;
-
 use protocol::Protocol;
+
+/// Access to the tauri-plugin-module-federation APIs.
+///
+/// The plugin is implemented entirely in Rust, so it behaves the same on desktop and
+/// mobile and ships no Android or iOS project.
+pub struct TauriPluginModuleFederation<R: Runtime>(AppHandle<R>);
+
+impl<R: Runtime> TauriPluginModuleFederation<R> {
+    pub fn ping(&self, payload: PingRequest) -> crate::Result<PingResponse> {
+        Ok(PingResponse {
+            value: payload.value,
+        })
+    }
+}
 
 /// Extensions to [`tauri::App`], [`tauri::AppHandle`] and [`tauri::Window`] to access the tauri-plugin-module-federation APIs.
 pub trait TauriPluginModuleFederationExt<R: Runtime> {
@@ -192,15 +196,24 @@ impl Builder {
         );
 
         builder
-            .setup(move |app, api| {
+            .setup(move |app, _api| {
                 let cache_dir = app.path().app_cache_dir()?.join(&self.cache_folder);
                 if let Err(error) = std::fs::create_dir_all(&cache_dir) {
                     log::warn!("failed to create {}: {error}", cache_dir.display());
                 }
                 let client = reqwest::Client::builder()
                     .connect_timeout(self.connect_timeout)
-                    .read_timeout(self.read_timeout)
-                    .build()?;
+                    .read_timeout(self.read_timeout);
+                // reqwest verifies TLS with the OS verifier by default, which on Android
+                // panics until the app initializes it over JNI and bundles its Kotlin
+                // component. Verify against the Mozilla root store there instead.
+                #[cfg(target_os = "android")]
+                let client = client.tls_certs_only(
+                    webpki_root_certs::TLS_SERVER_ROOT_CERTS
+                        .iter()
+                        .filter_map(|cert| reqwest::Certificate::from_der(cert).ok()),
+                );
+                let client = client.build()?;
                 let local_remotes = LocalRemotes::default();
                 for (prefix, base, path) in &self.local_remotes {
                     local_remotes.set(prefix, app.path().resolve(path, *base)?)?;
@@ -212,12 +225,7 @@ impl Builder {
                     self.rollback,
                 ));
                 app.manage(local_remotes);
-
-                #[cfg(mobile)]
-                let tauri_plugin_module_federation = mobile::init(app, api)?;
-                #[cfg(desktop)]
-                let tauri_plugin_module_federation = desktop::init(app, api)?;
-                app.manage(tauri_plugin_module_federation);
+                app.manage(TauriPluginModuleFederation(app.clone()));
 
                 Ok(())
             })
