@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.1.2 (2026-12-10)
+
+## What's Changed
+* chore(deps): update dependency @module-federation/runtime to v2.9.7 by @renovate[bot] in https://github.com/module-federation/tauri/pull/64
+* chore(deps): update pnpm to v12.26.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/70
+* chore(deps): update actions/setup-node action to v7.2.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/69
+* chore(deps): update dependency turbo to v2.11.14 by @renovate[bot] in https://github.com/module-federation/tauri/pull/66
+* chore(deps): update dependency @rslib/core to v1.1.1 by @renovate[bot] in https://github.com/module-federation/tauri/pull/65
+* chore(deps): update googleapis/release-please-action action to v5.0.1 by @renovate[bot] in https://github.com/module-federation/tauri/pull/71
+* chore(deps): update pnpm to v12.28.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/72
+* chore(renovate): add minimum release age by @gioboa in https://github.com/module-federation/tauri/pull/75
+* chore(deps): update example app dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/67
+* chore(deps): update rust dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/63
+* chore(deps): update dependency @module-federation/vite to v1.25.4 by @renovate[bot] in https://github.com/module-federation/tauri/pull/77
+* chore(deps): update dependency vite to v8.4.2 by @renovate[bot] in https://github.com/module-federation/tauri/pull/78
+* fix(plugin): build and run on Android by @Nsttt in https://github.com/module-federation/tauri/pull/76
+
+## New Contributors
+* @renovate[bot] made their first contribution in https://github.com/module-federation/tauri/pull/64
+* @gioboa made their first contribution in https://github.com/module-federation/tauri/pull/75
+
+**Full Changelog**: https://github.com/module-federation/tauri/compare/1.1.1...1.1.2
+
 ## 1.1.1 (2026-11-30)
 
 ## What's Changed
