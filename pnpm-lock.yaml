@@ -338,7 +338,7 @@ importers:
     devDependencies:
       '@module-federation/vite':
         specifier: ^1.23.9
-        version: 1.25.4(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
+        version: 1.26.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
       '@vitejs/plugin-react':
         specifier: ^6.2.1
         version: 6.3.1(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
@@ -363,7 +363,7 @@ importers:
     devDependencies:
       '@module-federation/vite':
         specifier: ^1.23.9
-        version: 1.25.4(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
+        version: 1.26.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
       '@tauri-apps/cli':
         specifier: ^2.10.1
         version: 2.13.0
@@ -530,8 +530,8 @@ packages:
   '@module-federation/third-party-dts-extractor@2.9.7':
     resolution: {integrity: sha512-nXDXT1tx79L7c9aGdgAxbEJfYd641NiuZGkolzNvx/skKUra2K0ISjxfPfQkdNYkEtPsSpTSxTHc+qHF8wDDcQ==}
 
-  '@module-federation/vite@1.25.4':
-    resolution: {integrity: sha512-zme7Y9qHrjbvegMRi2Tggl0eB+VM5bLEwNwff2D26Ji4sIG/HcWdF+zLO8UU5enD6EP8DQQTqhxoIZgUCSxinQ==}
+  '@module-federation/vite@1.26.0':
+    resolution: {integrity: sha512-MoAEuT9I0ynMR38nGr9JFVP3JQ7X4K+VlOD0+JKYXCJhAYfoF7wel1SGfmOA1llMhDe2IxyBhchLiRnR3zP/nA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.1.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -2348,7 +2348,7 @@ snapshots:
 
   '@module-federation/third-party-dts-extractor@2.9.7': {}
 
-  '@module-federation/vite@1.25.4(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))':
+  '@module-federation/vite@1.26.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))':
     dependencies:
       '@module-federation/dts-plugin': 2.9.7(typescript@7.0.2)
       '@module-federation/runtime': 2.9.7
