@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.3 (2026-12-12)
+
+## What's Changed
+* chore(deps): update dependency @rsbuild/core to v2.3.9 by @renovate[bot] in https://github.com/module-federation/tauri/pull/79
+* chore(deps): update dependency @module-federation/vite to v1.26.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/82
+* chore(deps): update rust crate serde to v1.0.230 by @renovate[bot] in https://github.com/module-federation/tauri/pull/81
+* chore(deps): update dependency @rsbuild/core to v2.3.10 by @renovate[bot] in https://github.com/module-federation/tauri/pull/84
+* chore(deps): update pnpm to v12.29.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/85
+* chore(deps): update googleapis/release-please-action action to v5.0.2 by @renovate[bot] in https://github.com/module-federation/tauri/pull/83
+
+
+**Full Changelog**: https://github.com/module-federation/tauri/compare/1.1.2...1.1.3
+
 ## 1.1.2 (2026-12-10)
 
 ## What's Changed
