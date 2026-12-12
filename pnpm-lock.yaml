@@ -211,17 +211,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       zephyr-rsbuild-plugin:
         specifier: ^1.0.1
-        version: 1.10.0(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+        version: 1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       '@rsbuild/core':
         specifier: ^2.3.1
-        version: 2.3.9(@module-federation/runtime-tools@2.9.7)
+        version: 2.3.10(@module-federation/runtime-tools@2.9.7)
       '@rsbuild/plugin-react':
         specifier: ^2.1.1
-        version: 2.1.1(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
+        version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       https-proxy-agent:
         specifier: ^9.0.0
         version: 9.1.0(supports-color@8.1.1)
@@ -251,17 +251,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       zephyr-rsbuild-plugin:
         specifier: ^1.0.1
-        version: 1.10.0(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+        version: 1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       '@rsbuild/core':
         specifier: ^2.3.1
-        version: 2.3.9(@module-federation/runtime-tools@2.9.7)
+        version: 2.3.10(@module-federation/runtime-tools@2.9.7)
       '@rsbuild/plugin-react':
         specifier: ^2.1.1
-        version: 2.1.1(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
+        version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       https-proxy-agent:
         specifier: ^9.0.0
         version: 9.1.0(supports-color@8.1.1)
@@ -294,17 +294,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       zephyr-rsbuild-plugin:
         specifier: ^1.0.1
-        version: 1.10.0(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+        version: 1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       '@rsbuild/core':
         specifier: ^2.3.1
-        version: 2.3.9(@module-federation/runtime-tools@2.9.7)
+        version: 2.3.10(@module-federation/runtime-tools@2.9.7)
       '@rsbuild/plugin-react':
         specifier: ^2.1.1
-        version: 2.1.1(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
+        version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       '@tauri-apps/cli':
         specifier: ^2.10.1
         version: 2.13.0
@@ -653,8 +653,8 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@rsbuild/core@2.3.9':
-    resolution: {integrity: sha512-lEgUWcZi7vGOKQZx+eqAM3Y5Cm6gAp7i80Bu6r73EoQgslH7cd6GGUnPwK5aPeYn7mjG0XKnZJ0pd6YEHQKIzw==}
+  '@rsbuild/core@2.3.10':
+    resolution: {integrity: sha512-XNxlOagAU9yMszSZLmOOO1CSNbSEErg7Y4S8PxjE8OreJCjWb5PFfEc/xtpzULtM2ZqFShMLzQ5XsAD7BwIE2A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2297,13 +2297,13 @@ snapshots:
       - utf-8-validate
       - vue-tsc
 
-  '@module-federation/rsbuild-plugin@2.9.7(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))':
+  '@module-federation/rsbuild-plugin@2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))':
     dependencies:
       '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       '@module-federation/node': 2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.0.2)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       '@module-federation/sdk': 2.9.7
     optionalDependencies:
-      '@rsbuild/core': 2.3.9(@module-federation/runtime-tools@2.9.7)
+      '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
@@ -2427,26 +2427,26 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7)':
+  '@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7)':
     dependencies:
       '@rspack/core': 2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24)
       '@swc/helpers': 0.5.24
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
 
-  '@rsbuild/plugin-react@2.1.1(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))':
+  '@rsbuild/plugin-react@2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))':
     dependencies:
       '@rspack/plugin-react-refresh': 2.0.3(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(react-refresh@0.19.0)
       react-refresh: 0.19.0
     optionalDependencies:
-      '@rsbuild/core': 2.3.9(@module-federation/runtime-tools@2.9.7)
+      '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
     transitivePeerDependencies:
       - '@rspack/core'
 
   '@rslib/core@1.1.1(@module-federation/runtime-tools@2.9.7)(typescript@7.0.2)':
     dependencies:
-      '@rsbuild/core': 2.3.9(@module-federation/runtime-tools@2.9.7)
-      rsbuild-plugin-dts: 1.1.1(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(typescript@7.0.2)
+      '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
+      rsbuild-plugin-dts: 1.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(typescript@7.0.2)
     optionalDependencies:
       typescript: 7.0.2
     transitivePeerDependencies:
@@ -3378,9 +3378,9 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.4.0
       '@rolldown/binding-win32-x64-msvc': 1.4.0
 
-  rsbuild-plugin-dts@1.1.1(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(typescript@7.0.2):
+  rsbuild-plugin-dts@1.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(typescript@7.0.2):
     dependencies:
-      '@rsbuild/core': 2.3.9(@module-federation/runtime-tools@2.9.7)
+      '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
       '@swc-next/parser': 0.9.1
       '@swc-next/walker': 0.9.1
     optionalDependencies:
@@ -3665,9 +3665,9 @@ snapshots:
 
   zephyr-edge-contract@1.10.0: {}
 
-  zephyr-rsbuild-plugin@1.10.0(@rsbuild/core@2.3.9(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1):
+  zephyr-rsbuild-plugin@1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1):
     dependencies:
-      '@rsbuild/core': 2.3.9(@module-federation/runtime-tools@2.9.7)
+      '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
       zephyr-agent: 1.10.0(supports-color@8.1.1)
       zephyr-rspack-plugin: 1.10.0(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
       zephyr-xpack-internal: 1.10.0(supports-color@8.1.1)
