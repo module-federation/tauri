@@ -224,7 +224,7 @@ importers:
         version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       https-proxy-agent:
         specifier: ^9.0.0
-        version: 9.1.0(supports-color@8.1.1)
+        version: 9.1.1(supports-color@8.1.1)
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@8.1.1)
@@ -264,7 +264,7 @@ importers:
         version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       https-proxy-agent:
         specifier: ^9.0.0
-        version: 9.1.0(supports-color@8.1.1)
+        version: 9.1.1(supports-color@8.1.1)
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@8.1.1)
@@ -310,7 +310,7 @@ importers:
         version: 2.13.1
       https-proxy-agent:
         specifier: ^9.0.0
-        version: 9.1.0(supports-color@8.1.1)
+        version: 9.1.1(supports-color@8.1.1)
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@8.1.1)
@@ -338,7 +338,7 @@ importers:
     devDependencies:
       '@module-federation/vite':
         specifier: ^1.23.9
-        version: 1.26.2(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
+        version: 1.26.3(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       '@vitejs/plugin-react':
         specifier: ^6.2.1
         version: 6.4.0(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
@@ -363,7 +363,7 @@ importers:
     devDependencies:
       '@module-federation/vite':
         specifier: ^1.23.9
-        version: 1.26.2(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
+        version: 1.26.3(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       '@tauri-apps/cli':
         specifier: ^2.10.1
         version: 2.13.1
@@ -530,8 +530,8 @@ packages:
   '@module-federation/third-party-dts-extractor@2.9.7':
     resolution: {integrity: sha512-nXDXT1tx79L7c9aGdgAxbEJfYd641NiuZGkolzNvx/skKUra2K0ISjxfPfQkdNYkEtPsSpTSxTHc+qHF8wDDcQ==}
 
-  '@module-federation/vite@1.26.2':
-    resolution: {integrity: sha512-wUorZxRdheGlqMrC/4JO9Z5DIALahhStUGVFcdCOjDmNh9eCKuZdfkTMztSBa11r2LFvTV/C/5N/kl/K8kicwQ==}
+  '@module-federation/vite@1.26.3':
+    resolution: {integrity: sha512-z2gDdV+BfoZzwZGnEw0yN+tzrZ4uV0L228nOhUWPuTs6CRruC/5wiG4+x/ojM8L0LAMuTd8gx/wIAasiUmHjSQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.1.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -1213,8 +1213,8 @@ packages:
     resolution: {integrity: sha512-RZNwNclF7+MS/8bDg70amg32dyeZGZxiDuQmZxKLAlQjr3jGyLx+4Kkk58UO7D2QdgFIQCovuSuZESne6RG6XQ==}
     engines: {node: '>= 6.0.0'}
 
-  agent-base@9.0.0:
-    resolution: {integrity: sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==}
+  agent-base@9.0.1:
+    resolution: {integrity: sha512-X+DyIGm74CngI4yfZLr3L5Ck5SoH2ItAXirT5iqP92UckAY4pCeTwRDTX+RclaCtO7WkTMP+OcHIHQ4qcDxPeA==}
     engines: {node: '>= 20'}
 
   ajv-formats@3.0.1:
@@ -1538,8 +1538,8 @@ packages:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
 
-  https-proxy-agent@9.1.0:
-    resolution: {integrity: sha512-ag87y7cJJ9/3+GxFr8Oy4O5faDsGRGnBGsJj/YjOSsSx/5eadKLYTMPlzuR6obgoCDDm0abAAZitXXQkMOPSpA==}
+  https-proxy-agent@9.1.1:
+    resolution: {integrity: sha512-igOoinoVsf0R90H1SLF8wGERwPU316wY84YtLle2F1qJWt+syUowbhM2mEfuum0mrkKjhmv8Z0Nr9QWtXAyh+Q==}
     engines: {node: '>= 20'}
 
   iconv-lite@0.6.3:
@@ -1830,8 +1830,8 @@ packages:
     resolution: {integrity: sha512-C+y9x90UElAddDZmV4qOx9W53B61PO7cIqWz2dQsWlwswuq4mr8NEwytdGKboYbQlGZ3awrkTeNvcZiZNHnQ8A==}
     engines: {node: '>=20'}
 
-  proxy-agent-negotiate@1.1.0:
-    resolution: {integrity: sha512-N8IBcM3UgCVzz2L2Lqv8DVntDnnC8/hiV4nEDUPkqq72TPUgYWjQc+bdZlBPZK9LzPAvOY//gAt0S0DApoOXWQ==}
+  proxy-agent-negotiate@1.1.1:
+    resolution: {integrity: sha512-fkaDmvPmDRIOfY4K0yL8fa/o+Cs1OtPN6TL9W/vRB69Ez5X4Mi3oqAMAv0ZgMRx/dEU3Jj2du5B40lodq14IKA==}
     engines: {node: '>= 20'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -2350,7 +2350,7 @@ snapshots:
 
   '@module-federation/third-party-dts-extractor@2.9.7': {}
 
-  '@module-federation/vite@1.26.2(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))':
+  '@module-federation/vite@1.26.3(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))':
     dependencies:
       '@module-federation/dts-plugin': 2.9.7(typescript@7.1.2)
       '@module-federation/runtime': 2.9.7
@@ -2841,7 +2841,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  agent-base@9.0.0: {}
+  agent-base@9.0.1: {}
 
   ajv-formats@3.0.1:
     dependencies:
@@ -3135,11 +3135,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@9.1.0(supports-color@8.1.1):
+  https-proxy-agent@9.1.1(supports-color@8.1.1):
     dependencies:
-      agent-base: 9.0.0
+      agent-base: 9.0.1
       debug: 4.4.3(supports-color@8.1.1)
-      proxy-agent-negotiate: 1.1.0
+      proxy-agent-negotiate: 1.1.1
     transitivePeerDependencies:
       - kerberos
       - supports-color
@@ -3325,7 +3325,7 @@ snapshots:
 
   powershell-utils@0.2.1: {}
 
-  proxy-agent-negotiate@1.1.0: {}
+  proxy-agent-negotiate@1.1.1: {}
 
   range-parser@1.2.0: {}
 
@@ -3657,7 +3657,7 @@ snapshots:
       ci-info: 4.5.0
       debug: 4.4.3(supports-color@8.1.1)
       eventsource: 5.1.7
-      https-proxy-agent: 9.1.0(supports-color@8.1.1)
+      https-proxy-agent: 9.1.1(supports-color@8.1.1)
       jiti: 2.7.0
       jose: 6.3.1
       open: 11.0.4
