@@ -187,13 +187,13 @@ importers:
     devDependencies:
       turbo:
         specifier: ^2.9.16
-        version: 2.11.17
+        version: 2.11.18
 
   example:
     devDependencies:
       turbo:
         specifier: ^2.9.16
-        version: 2.11.17
+        version: 2.11.18
 
   example/guest:
     dependencies:
@@ -215,7 +215,7 @@ importers:
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       '@rsbuild/core':
         specifier: ^2.3.1
         version: 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -233,7 +233,7 @@ importers:
         version: 7.1.2
       webpack:
         specifier: ^5.106.0
-        version: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+        version: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
 
   example/guest-2:
     dependencies:
@@ -255,7 +255,7 @@ importers:
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       '@rsbuild/core':
         specifier: ^2.3.1
         version: 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -273,7 +273,7 @@ importers:
         version: 7.1.2
       webpack:
         specifier: ^5.106.0
-        version: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+        version: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
 
   example/host:
     dependencies:
@@ -298,7 +298,7 @@ importers:
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       '@rsbuild/core':
         specifier: ^2.3.1
         version: 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -322,7 +322,7 @@ importers:
         version: 9.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       webpack:
         specifier: ^5.106.0
-        version: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+        version: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
 
   example/vite-guest:
     dependencies:
@@ -962,33 +962,33 @@ packages:
   '@toon-format/toon@4.4.0':
     resolution: {integrity: sha512-A6UcsVoWbNdhdLNhJbe6JpRlocmf/DZGG57fur3bd8oQtsjBaKWo2hHbOU2zTuy+byUmLIOyP1xJeitopCZzpQ==}
 
-  '@turbo/darwin-64@2.11.17':
-    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
+  '@turbo/darwin-64@2.11.18':
+    resolution: {integrity: sha512-BiZA5zR5CTvaRsRb0KsIVNKrAyGffCv6x041VPmv3daolZ0sSfndlm6L2Mcp/nvsmum+JxXjog7C77w+6n18Gw==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.17':
-    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
+  '@turbo/darwin-arm64@2.11.18':
+    resolution: {integrity: sha512-Q/SFpoQmTu2RCuGUZPcmm/5iH58U/0yypf6/vHfKsDsuremwI4PaQCBxjZVqZ7rLt+U3mEg5PG1HkYuxWDBT7A==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.17':
-    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
+  '@turbo/linux-64@2.11.18':
+    resolution: {integrity: sha512-/YdwQgGjJSLXFGxVPfk74sf1U/lClmDv3xuNIZHDkXFhcZqkYLjTgxvr8zKERRw/cPInoCm5w5Dx7Ec4ap+5lA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.17':
-    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
+  '@turbo/linux-arm64@2.11.18':
+    resolution: {integrity: sha512-c55CKNoKiQ++gsQvO6Dh2MjJ9mCR5DK2bI3QLlkfoiygndlbFYQn0Q6w3cQ8zpqCxcMFPDXKFdYOSHHA4D1ZHg==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.17':
-    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
+  '@turbo/windows-64@2.11.18':
+    resolution: {integrity: sha512-S+hbYjCEpziPeUnavfa7qejpa9FUBErrk1KIPhH1oTN8v72aCJlPToHGXNpiJhD3zcaPpeGjxIQGBR27R/wcDw==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.17':
-    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
+  '@turbo/windows-arm64@2.11.18':
+    resolution: {integrity: sha512-p5/EvTfwxpdcD3ot0/cAK7DFFiopUFoUH6QcZm8JqsFuJ6oB1xNTSM84apljK0A2LrdimvjS3SCb7AHGy1R4IA==}
     cpu: [arm64]
     os: [win32]
 
@@ -1712,8 +1712,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.16.1:
-    resolution: {integrity: sha512-GTAiZx8Bhk8J2chYwvErMUKUvXc1JFs4FVgCAYpI7KJjlM/Eyd2iuLbbtK/wJ2CaP28Bpj3ALMglESW930wE1g==}
+  minimizer-webpack-plugin@5.16.3:
+    resolution: {integrity: sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -1913,8 +1913,8 @@ packages:
     resolution: {integrity: sha512-zJlMCZ0cAR5p/Y4oVpRoqioDMJcGxaXRrQ/4rP4WyR84vc5z/DolXdbvXeDpTwbtocDFr2rhPqHPErDCUtz2kA==}
     engines: {node: '>= 10.13.0'}
 
-  schema-utils@4.8.7:
-    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
+  schema-utils@4.8.8:
+    resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -2000,8 +2000,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  turbo@2.11.17:
-    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
+  turbo@2.11.18:
+    resolution: {integrity: sha512-5TQbihhOQGZQDBHqXR082w27+IwgoNSnC2Xg0+FMIS7vIoMVbLSbw1idmBh4jyquCXh1c027yBfUNwNsEocBVA==}
     hasBin: true
 
   type-fest@2.19.0:
@@ -2092,8 +2092,8 @@ packages:
     resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.114.4:
-    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
+  webpack@5.114.5:
+    resolution: {integrity: sha512-F9lDJQ86MTByGPG4GBbv1h+beOVnSJ3JNNc34RJ8qviAzV9XHAqOa8UlsFIeZ/k6Og3cGDpmAa2YbHfCKUQe+w==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -2238,7 +2238,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@module-federation/enhanced@2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@module-federation/enhanced@2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
       '@module-federation/bridge-react-webpack-plugin': 2.9.7
       '@module-federation/cli': 2.9.7(typescript@7.1.2)
@@ -2255,7 +2255,7 @@ snapshots:
       tapable: 2.3.0
     optionalDependencies:
       typescript: 7.1.2
-      webpack: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
@@ -2282,16 +2282,16 @@ snapshots:
       - utf-8-validate
       - vue-tsc
 
-  '@module-federation/node@2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@module-federation/node@2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
-      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       '@module-federation/runtime': 2.9.7
       '@module-federation/sdk': 2.9.7
       encoding: 0.1.13
       node-fetch: 2.7.0(encoding@0.1.13)
       tapable: 2.3.0
     optionalDependencies:
-      webpack: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
@@ -2299,10 +2299,10 @@ snapshots:
       - utf-8-validate
       - vue-tsc
 
-  '@module-federation/rsbuild-plugin@2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@module-federation/rsbuild-plugin@2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
-      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
-      '@module-federation/node': 2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
+      '@module-federation/node': 2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       '@module-federation/sdk': 2.9.7
     optionalDependencies:
       '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -2650,22 +2650,22 @@ snapshots:
 
   '@toon-format/toon@4.4.0': {}
 
-  '@turbo/darwin-64@2.11.17':
+  '@turbo/darwin-64@2.11.18':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.17':
+  '@turbo/darwin-arm64@2.11.18':
     optional: true
 
-  '@turbo/linux-64@2.11.17':
+  '@turbo/linux-64@2.11.18':
     optional: true
 
-  '@turbo/linux-arm64@2.11.17':
+  '@turbo/linux-arm64@2.11.18':
     optional: true
 
-  '@turbo/windows-64@2.11.17':
+  '@turbo/windows-64@2.11.18':
     optional: true
 
-  '@turbo/windows-arm64@2.11.17':
+  '@turbo/windows-arm64@2.11.18':
     optional: true
 
   '@tybys/wasm-util@0.10.5':
@@ -3269,12 +3269,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35)):
+  minimizer-webpack-plugin@5.16.3(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+      schema-utils: 4.8.8(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       terser: 5.51.4
-      webpack: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
     optionalDependencies:
       lightningcss: 1.33.0
       postcss: 8.5.35
@@ -3409,14 +3409,14 @@ snapshots:
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.7(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35)):
+  schema-utils@4.8.8(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.114.4(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
 
   serve-handler@6.1.7:
     dependencies:
@@ -3507,14 +3507,14 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  turbo@2.11.17:
+  turbo@2.11.18:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.17
-      '@turbo/darwin-arm64': 2.11.17
-      '@turbo/linux-64': 2.11.17
-      '@turbo/linux-arm64': 2.11.17
-      '@turbo/windows-64': 2.11.17
-      '@turbo/windows-arm64': 2.11.17
+      '@turbo/darwin-64': 2.11.18
+      '@turbo/darwin-arm64': 2.11.18
+      '@turbo/linux-64': 2.11.18
+      '@turbo/linux-arm64': 2.11.18
+      '@turbo/windows-64': 2.11.18
+      '@turbo/windows-arm64': 2.11.18
 
   type-fest@2.19.0: {}
 
@@ -3591,7 +3591,7 @@ snapshots:
 
   webpack-sources@3.8.0: {}
 
-  webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35):
+  webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -3604,8 +3604,8 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
-      schema-utils: 4.8.7(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
+      minimizer-webpack-plugin: 5.16.3(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
+      schema-utils: 4.8.8(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
       tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.8.0
