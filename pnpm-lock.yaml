@@ -224,7 +224,7 @@ importers:
         version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       https-proxy-agent:
         specifier: ^9.0.0
-        version: 9.1.1(supports-color@8.1.1)
+        version: 9.1.2(supports-color@8.1.1)
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@8.1.1)
@@ -264,7 +264,7 @@ importers:
         version: 2.1.1(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))
       https-proxy-agent:
         specifier: ^9.0.0
-        version: 9.1.1(supports-color@8.1.1)
+        version: 9.1.2(supports-color@8.1.1)
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@8.1.1)
@@ -310,7 +310,7 @@ importers:
         version: 2.13.1
       https-proxy-agent:
         specifier: ^9.0.0
-        version: 9.1.1(supports-color@8.1.1)
+        version: 9.1.2(supports-color@8.1.1)
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@8.1.1)
@@ -1538,8 +1538,8 @@ packages:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
 
-  https-proxy-agent@9.1.1:
-    resolution: {integrity: sha512-igOoinoVsf0R90H1SLF8wGERwPU316wY84YtLle2F1qJWt+syUowbhM2mEfuum0mrkKjhmv8Z0Nr9QWtXAyh+Q==}
+  https-proxy-agent@9.1.2:
+    resolution: {integrity: sha512-cYk565KB7W670JX2z21B5gMFQv7I01Rhv5yY6RcZSY6Zbv/D0mLkFKuB2meQw0yDfZdQyQLPZWRhgstUmhICPw==}
     engines: {node: '>= 20'}
 
   iconv-lite@0.6.3:
@@ -3135,7 +3135,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@9.1.1(supports-color@8.1.1):
+  https-proxy-agent@9.1.2(supports-color@8.1.1):
     dependencies:
       agent-base: 9.0.1
       debug: 4.4.3(supports-color@8.1.1)
@@ -3657,7 +3657,7 @@ snapshots:
       ci-info: 4.5.0
       debug: 4.4.3(supports-color@8.1.1)
       eventsource: 5.1.7
-      https-proxy-agent: 9.1.1(supports-color@8.1.1)
+      https-proxy-agent: 9.1.2(supports-color@8.1.1)
       jiti: 2.7.0
       jose: 6.3.1
       open: 11.0.4
